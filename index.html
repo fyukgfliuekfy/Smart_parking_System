@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking System Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="icon">🅿️</span>
+                <h1>SmartPark Analytics</h1>
+            </div>
+            <div class="time-display" id="time-display">00:00:00</div>
+        </header>
+        
+        <main>
+            <section class="stats-panel">
+                <div class="stat-card glass-panel">
+                    <h3>Total Capacity</h3>
+                    <p class="stat-value" id="total-spots">0</p>
+                </div>
+                <div class="stat-card glass-panel available">
+                    <h3>Available Spots</h3>
+                    <p class="stat-value" id="available-spots">0</p>
+                </div>
+                <div class="stat-card glass-panel occupied">
+                    <h3>Occupied Spots</h3>
+                    <p class="stat-value" id="occupied-spots">0</p>
+                </div>
+                <div class="stat-card glass-panel revenue">
+                    <h3>Est. Revenue (Day)</h3>
+                    <p class="stat-value" id="revenue">$0</p>
+                </div>
+            </section>
+
+            <section class="parking-layout glass-panel">
+                <div class="layout-header">
+                    <h2>Live Parking Layout</h2>
+                    <div class="legend">
+                        <span class="legend-item"><span class="color-box free"></span> Available</span>
+                        <span class="legend-item"><span class="color-box taken"></span> Occupied</span>
+                    </div>
+                </div>
+                
+                <div class="zones-container">
+                    <div class="parking-zone" id="zone-A">
+                        <div class="zone-title">Zone A (Premium)</div>
+                        <div class="spots-grid" id="grid-a"></div>
+                    </div>
+                    
+                    <div class="parking-zone" id="zone-B">
+                        <div class="zone-title">Zone B (Standard)</div>
+                        <div class="spots-grid" id="grid-b"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
